@@ -1,0 +1,2 @@
+# Mwangi-
+Stock predictions software 
