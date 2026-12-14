@@ -1,3 +1,0 @@
-git add .github/workflows/build.yml
-git commit -m "Fix libtinfo5"
-git push
